@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(node:*)",
+      "Skill(claude-api)",
+      "mcp__svs-api__get_token_metadata",
+      "mcp__svs-api__get_token_price"
+    ]
+  }
+}
